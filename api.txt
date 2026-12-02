@@ -1,2 +1,1 @@
-"https://api.openweathermap.org/data/2.5/weather?units=metric&q="
-https://api.openweathermap.org/data/2.5/weather?q=ahmedabad&appid=0cdc22473a871a2e9f5a32ad6be9be0c&unit=metric
+
